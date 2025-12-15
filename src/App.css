@@ -1,0 +1,70 @@
+:root {
+  --bg: #0a1a2f;        /* Deep navy background */
+  --panel: #1c1c1c;     /* Charcoal grey panels */
+  --text: #ffffff;      /* Crisp white text */
+  --muted: #a0aec0;     /* Muted grey for secondary text */
+  --primary: #006644;   /* Muted forest green for buttons */
+  --danger: #b22222;    /* Business red for warnings */
+  --border: #2d3748;    /* Subtle grey border */
+  --highlight: #d4af37; /* Bold gold for money highlights */
+}
+
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: "Segoe UI", "Roboto", sans-serif; /* Clean, professional font */
+  background: var(--bg);
+  color: var(--text);
+}
+
+.container { max-width: 1000px; margin: 40px auto; padding: 0 20px; }
+h1, h2 { margin: 0 0 16px; font-size: 28px; color: var(--text); }
+
+.grid { display: grid; grid-template-columns: 1fr 1.2fr; gap: 20px; }
+.panel { background: var(--panel); border: 1px solid var(--border); border-radius: 12px; padding: 16px; }
+
+.form .row, .filters .row { display: flex; flex-direction: column; gap: 6px; margin-bottom: 12px; }
+label { font-size: 13px; color: var(--muted); }
+input, select {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: #2d3748;
+  color: var(--text);
+}
+button {
+  padding: 10px 14px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+}
+button.primary { background: var(--primary); color: white; }
+button.danger { background: var(--danger); color: white; }
+
+.list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 12px; }
+.item {
+  display: grid;
+  grid-template-columns: 1fr auto auto;
+  gap: 12px;
+  align-items: center;
+  padding: 12px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: #1a202c;
+}
+.item .title { font-weight: 700; color: var(--text); }
+.item .meta { color: var(--muted); font-size: 13px; display: flex; gap: 8px; }
+.amount { font-weight: 700; color: var(--highlight); } /* Gold highlight for money */
+
+.summary { display: flex; flex-direction: column; gap: 10px; margin-top: 12px; }
+.chip {
+  display: inline-block;
+  background: #2d3748;
+  border: 1px solid var(--border);
+  padding: 6px 10px;
+  border-radius: 999px;
+  margin-right: 6px;
+  color: var(--text);
+}
+.muted { color: var(--muted); }
